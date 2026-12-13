@@ -3,7 +3,7 @@
 
 package:
   name: r-brglm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 18c049b04670219db17b347c7e65271d599804991cfb51a840b9f81604ea03dc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
